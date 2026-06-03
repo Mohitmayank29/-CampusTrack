@@ -34,7 +34,8 @@ data class GalleryEvent(
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun GalleryScreen(navController: NavController) {
-
+//
+    // work
     val galleryEvents = listOf(
         GalleryEvent(
             title = "Mother Day Activity",
