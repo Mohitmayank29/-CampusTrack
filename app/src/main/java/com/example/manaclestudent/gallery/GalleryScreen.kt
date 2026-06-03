@@ -35,7 +35,7 @@ data class GalleryEvent(
 @Composable
 fun GalleryScreen(navController: NavController) {
 //
-    // work
+    // work dfcbgvnhbmjnk,
     val galleryEvents = listOf(
         GalleryEvent(
             title = "Mother Day Activity",
